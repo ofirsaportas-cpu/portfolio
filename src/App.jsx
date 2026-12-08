@@ -252,7 +252,7 @@ export default function App() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
             >
-              UX/UI Designer
+              UX/UI Designer · AI Builder
             </motion.p>
             <motion.h1
               className="hero-headline"
